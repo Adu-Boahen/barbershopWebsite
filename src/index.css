@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: #D4AF37;
+    --color-bg-main: #111111;
+    --color-bg-secondary: #1E1E1E;
+    --color-bg-card: #2B2B2B;
+    --color-text-main: #FFFFFF;
+    --color-text-sub: #CFCFCF;
+    --color-border-main: #3C3C3C;
+  }
+
+  body {
+    background-color: #111111;
+    color: #FFFFFF;
+  }
+}
+
+/* Custom scrollbar and utilities for the barbershop theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111111;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3C3C3C;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}

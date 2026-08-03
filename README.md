@@ -4,7 +4,7 @@ A production-ready, full-featured barbershop booking application built with a pr
 
 ---
 
-## 🌟 Key Features
+## Key Features
 
 ### 1. Customer-Facing Website & Service Catalog
 - **Hero Lounge**: High-impact visual branding, quick booking CTAs, and live ratings.
@@ -34,7 +34,7 @@ A production-ready, full-featured barbershop booking application built with a pr
 
 ---
 
-## 🗄️ Supabase PostgreSQL Setup & Migration
+## Supabase PostgreSQL Setup & Migration
 
 ### 1. Execute SQL Migration Script
 Copy the contents of `supabase_schema.sql` at the root of this project and execute it in your **Supabase SQL Editor**:
@@ -54,7 +54,7 @@ VITE_SUPABASE_ANON_KEY="your-supabase-anon-key"
 
 ---
 
-## 🛠️ Local Development & Scripts
+##  Local Development & Scripts
 
 ```bash
 # Start development server
@@ -69,9 +69,10 @@ npm run build
 
 ---
 
-## 🔒 Security & RLS Policies
+##  Security & RLS Policies
 
 - Public users can read active barbers, active services, approved reviews, and shop settings.
 - Customers can only read and update their own appointments and profiles.
 - Admins have full CRUD management rights enforced via role verification and database security policies.
 # barbershopWebsite
+
